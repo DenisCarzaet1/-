@@ -1,0 +1,23 @@
+﻿<Window x:Class="Treygolnik.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Treygolnik"
+        mc:Ignorable="d"
+        Title="Проверка существования треугольника" Height="450" Width="800">
+    <Grid>
+        <Canvas Background="CadetBlue">
+            <TextBox Name="txtA" TextWrapping="Wrap" Width="120" Margin="72,165,608,246"/>
+            <TextBox Name="txtB" TextWrapping="Wrap" Width="120" Margin="72,217,608,194"/>
+            <TextBox Name="txtC" TextWrapping="Wrap" Width="120" Margin="72,271,608,140"/>
+            <Label Content="Сторона a" Margin="94,140,630,269" Width="75" Height="25" RenderTransformOrigin="0.454,1.319"/>
+            <Label Content="Сторона b" Margin="94,193,630,216" Width="75" Height="25" RenderTransformOrigin="0.454,1.319"/>
+            <Label Content="Сторона c" Margin="94,246,630,163" Width="75" Height="25" RenderTransformOrigin="0.454,1.319"/>
+            <Button Content="Проверить сущ." Margin="160,300,0,0" Width="100" Click="Calculate_Click" Background="AliceBlue"/>
+            <Button Content="Очистить поля" Margin="10,300,0,0" Width="100" Click="Clear_Click" Background="AliceBlue"/>
+            <Button Content="Выход" Margin="700,380,0,0" Width="70" Click="Exit_Click" Background="AliceBlue"/>
+            <TextBlock Name="txtResult" TextWrapping="Wrap" Text="Результат:" Width="162" Height="17" Canvas.Left="238" Canvas.Top="217" HorizontalAlignment="Left" VerticalAlignment="Center"/>
+        </Canvas>
+    </Grid>
+</Window>
