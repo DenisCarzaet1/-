@@ -1,0 +1,15 @@
+D:\Praktika\Treygolnik\Treygolnik\bin\Release\Treygolnik.exe.config
+D:\Praktika\Treygolnik\Treygolnik\bin\Release\Treygolnik.exe
+D:\Praktika\Treygolnik\Treygolnik\bin\Release\Treygolnik.pdb
+D:\Praktika\Treygolnik\Treygolnik\obj\Release\Treygolnik.csproj.AssemblyReference.cache
+D:\Praktika\Treygolnik\Treygolnik\obj\Release\MainWindow.g.cs
+D:\Praktika\Treygolnik\Treygolnik\obj\Release\App.g.cs
+D:\Praktika\Treygolnik\Treygolnik\obj\Release\Treygolnik_MarkupCompile.cache
+D:\Praktika\Treygolnik\Treygolnik\obj\Release\Treygolnik_MarkupCompile.lref
+D:\Praktika\Treygolnik\Treygolnik\obj\Release\MainWindow.baml
+D:\Praktika\Treygolnik\Treygolnik\obj\Release\Treygolnik.g.resources
+D:\Praktika\Treygolnik\Treygolnik\obj\Release\Treygolnik.Properties.Resources.resources
+D:\Praktika\Treygolnik\Treygolnik\obj\Release\Treygolnik.csproj.GenerateResource.cache
+D:\Praktika\Treygolnik\Treygolnik\obj\Release\Treygolnik.csproj.CoreCompileInputs.cache
+D:\Praktika\Treygolnik\Treygolnik\obj\Release\Treygolnik.exe
+D:\Praktika\Treygolnik\Treygolnik\obj\Release\Treygolnik.pdb
